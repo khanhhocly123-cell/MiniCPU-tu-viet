@@ -3,7 +3,7 @@ Dự án tự viết để hiểu system verilog , Minamalize sử dụng AI
 
 
 Đây là dự án do Nguyễn Nam Khánh tự làm để tự thiết một con mini CPU tại nhà nhằm mục đich :)) học tập thiết kế số, tất cả sẽ được viết bằng tay và không sử dụng Ây ai nên là có thể yên tâm rằng những
-file trong này đều được build lên từ những sai lầm và kiến thức 
+file trong này đều được build lên từ những sai lầm và kiến thức . K xài AI để đụng chạm code nhưng có xài để học hỏi 
 
 
 30/12/2026: Hoàn thành xong môn kĩ thuật số, mình tự làm một Mini project về Mini CPU, bài đầu tiên mình tự viết là bài 1, về thanh ghi và cấu tạo của thanh ghi, cũng như tự viết test bench
