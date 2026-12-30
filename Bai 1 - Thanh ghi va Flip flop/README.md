@@ -15,13 +15,13 @@ Dưới này là thanh ghi 3 bit mình tự vẽ
 
 
 
-![Hình thanh ghi 3 bit](Bai 1 - Thanh ghi va Flip flop/964a3cf8-904f-4a42-b7f3-17b363e49dfe.png)
+![Hình thanh ghi 3 bit](964a3cf8-904f-4a42-b7f3-17b363e49dfe.png)
 
 
 Từ đây mình viết code SV cho thanh ghi (reg.n) :)) Mình viết theo kiểu suy từ mạch ra nên sẽ hơi dài , tối ưu thì mình nghỉ chỉ cần xài always_ff xong xét thêm Rin nữa thì chúng
 ta sẽ có mạch hoạt động tương tự :))
 
-Code register thì mình học được cái intvar tạo biến i để chạy vòng lặp giống c khá hay và khởi tạo bằng generate và endgenerate
+Code register thì mình học được cái genvar tạo biến i để chạy vòng lặp giống c khá hay và khởi tạo bằng generate và endgenerate
 Giờ minh mới hiểu ý nghĩa mấy cái dut với ut, thực ra nó k phải danh hiệu cứng mà chỉ là cái tên (dut = device under test)
 À qua vụ này mình cũng học được sự khác nhau giữa <= và = nữa, khá hay á
 
