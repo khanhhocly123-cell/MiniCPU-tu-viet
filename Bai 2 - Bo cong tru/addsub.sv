@@ -1,8 +1,8 @@
-module ALU #(parameter int n = 9)
+module addsub #(parameter int n = 9)
 (
 input logic [n-1:0] A, B,
 input logic Addsub,
-output logic [n-1:0] S
+output logic [n-1:0] result
 );
 
 
@@ -14,7 +14,7 @@ genvar i;
 generate
 for (i = 0; i < n; i++)
 begin: congtru
-FA noiday (.A(A[i]) ,.B(B[i] ^ Addsub) ,.C(c[i]), .S(S[0]), .Cout(c[i+1]));
+FA noiday (.A(A[i]) ,.B(B[i] ^ Addsub) ,.C(c[i]), .S(result[i]), .Cout(c[i+1]));
 end
 endgenerate
 endmodule
