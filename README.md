@@ -11,4 +11,4 @@ file trong này đều được build lên từ những sai lầm và kiến th�
 
 **B1: Thanh ghi (DFF + Mux)**
 
-**B2: Bộ cộng trừ **
+**B2: Bộ cộng trừ**
