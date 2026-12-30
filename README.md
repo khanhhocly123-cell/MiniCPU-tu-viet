@@ -10,3 +10,5 @@ file trong này đều được build lên từ những sai lầm và kiến th�
 để kiểm tra thanh ghi. Phần còn lại sẽ lần lượt là các BT nhỏ mình sẽ viết dần để hoàn thiện CPU
 
 **B1: Thanh ghi (DFF + Mux)**
+
+**B2: Bộ cộng trừ **
