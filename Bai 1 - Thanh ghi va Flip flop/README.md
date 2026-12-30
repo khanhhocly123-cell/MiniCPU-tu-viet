@@ -15,7 +15,7 @@ Dưới này là thanh ghi 3 bit mình tự vẽ
 
 
 
-
+![Hình thanh ghi 3 bit](Bai 1 - Thanh ghi va Flip flop/964a3cf8-904f-4a42-b7f3-17b363e49dfe.png)
 
 
 Từ đây mình viết code SV cho thanh ghi (reg.n) :)) Mình viết theo kiểu suy từ mạch ra nên sẽ hơi dài , tối ưu thì mình nghỉ chỉ cần xài always_ff xong xét thêm Rin nữa thì chúng
