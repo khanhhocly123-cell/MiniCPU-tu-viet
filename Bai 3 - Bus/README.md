@@ -17,3 +17,6 @@ không làm được quá nhiều mai mình sẽ update thêm Testbench cho bus 
 
 
 ![hình mô tả BUS - Lý do tại BUS lại không cần chọn kênh Out](bus-2.png)
+
+
+Upd: Đã push testbench, vòng lặp trong testbench sẽ xài integer nhé!! k xài genvar
