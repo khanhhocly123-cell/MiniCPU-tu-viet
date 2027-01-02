@@ -17,6 +17,8 @@ file trong này đều được build lên từ những sai lầm và kiến th�
 
 **B3: Bus** (ts is horrify)
 
+**B4: Program Counter (DFF có điều kiện?)**
+
 
 
 Upd: Happy New year 2027!
