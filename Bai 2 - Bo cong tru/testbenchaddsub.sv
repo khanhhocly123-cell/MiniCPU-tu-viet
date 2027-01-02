@@ -5,7 +5,7 @@ module testbenchalu;
  logic AddSub;
  logic [8:0] Result;
 
-addsub noidaydut (.A(A), .B(B), .AddSub(AddSub), .Result(Result));
+addsub noidaydut (.A(A), .B(B), .Addsub(AddSub), .result(Result));
 
 
 initial begin

@@ -10,7 +10,7 @@ module testbenchmultiplexers;
  logic [8:0] buswires;
  
  
-multiplexers noidaydut (.R0(R0),.R1(R1),.R2(R2),.R3(R3),.R4(R4),.R5(R5),.R6(R6)
+bus noidaydut (.R0(R0),.R1(R1),.R2(R2),.R3(R3),.R4(R4),.R5(R5),.R6(R6)
 ,.R7(R7),.G(G),.Din(Din),.Rout(Rout),.Dout(Dout),.Gout(Gout),.buswires(buswires));
 
 
